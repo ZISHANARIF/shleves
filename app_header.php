@@ -80,96 +80,99 @@
                     <div class="menu main_header" bis_skin_checked="1">
                         <ul class="nav">
                             <li class="active"><a href="./index.php" title="Home">Home</a></li>
-                            <li><a href="#" title="About Us">About</a></li>
+                            <li><a href="about.php" title="About Us">About</a></li>
                             <li class="ls-submenu ">
-                                <a href="#" title="Our Products">Products</a>
+                                <a href="products.php" title="Our Products">Products</a>
                                 <ul class="ls-dropdown">
 
                                     <li class="ls-dropdown">
-                                        <a href="#" title="PSA Oxygen Plant">PSA Oxygen Plant
-                                        </a>
-                                    </li>
-
-
-
-                                    <li class="ls-dropdown">
-                                        <a href="#" title="Portable X-Ray Machine with AI & Tripod
-                                                ">Portable X-Ray Machine with AI & Tripod
-
-                                        </a>
-
+                                        <a href="#" title="PSA Oxygen Plant">PSA Oxygen Plant</a>
                                     </li>
 
                                     <li class="ls-dropdown">
-                                        <a href="#" title="Pocket/Portable ECG Machine">Pocket/Portable ECG Machine
-
-                                        </a>
-
-                                    </li>
-
-
-                                    <li class="ls-dropdown">
-                                        <a href="#" title="lorem">Multipara Monitor
-
-                                        </a>
-
+                                        <a href="#" title="PSA Oxygen System">PSA Oxygen System</a>
                                     </li>
 
                                     <li class="ls-dropdown">
-                                        <a href="#" title="Lab Furniture">Lab Furniture
-
-                                        </a>
-
+                                        <a href="#" title="PSA Oxygen Gas System">PSA Oxygen Gas System</a>
                                     </li>
 
                                     <li class="ls-dropdown">
-                                        <a href="#" title="Hospital Furniture">Hospital Furniture
-
-                                        </a>
+                                        <a href="#" title="PSA Oxygen Concentrator">PSA Oxygen Concentrator</a>
                                     </li>
 
                                     <li class="ls-dropdown">
-                                        <a href="#" title="Dialysis Machines">Dialysis Machines
-
-                                        </a>
-
+                                        <a href="#" title="PSA Medical Oxygen Plant">PSA Medical Oxygen Plant</a>
                                     </li>
 
                                     <li class="ls-dropdown">
-                                        <a href="#" title="Portable Lab">Portable Lab
-
-                                        </a>
-
+                                        <a href="#" title="Oxygen Plant">Oxygen Plant</a>
                                     </li>
 
                                     <li class="ls-dropdown">
-                                        <a href="#" title="Health ATM">Health ATM
-
-                                        </a>
-
+                                        <a href="#" title="Oxygen Gas Plant">Oxygen Gas Plant</a>
                                     </li>
 
                                     <li class="ls-dropdown">
-                                        <a href="#" title="Linear Accelerator">Linear Accelerator
-
-                                        </a>
-
-                                    </li>
-
-
-                                    <li class="ls-dropdown">
-                                        <a href="#" title="Mammography Machine">Mammography Machine
-
-                                        </a>
-
+                                        <a href="#" title="Medical Oxygen Plant">Medical Oxygen Plant</a>
                                     </li>
 
                                     <li class="ls-dropdown">
-                                        <a href="#" title="Breast Screening Device">Breast Screening Device
-
-                                        </a>
-
+                                        <a href="#" title="Oxygen Producing Plant">Oxygen Producing Plant</a>
                                     </li>
+
+                                    <li class="ls-dropdown">
+                                        <a href="#" title="Industrial PSA Oxygen Plant">Industrial PSA Oxygen Plant</a>
+                                    </li>
+
+                                    <li class="ls-dropdown">
+                                        <a href="#" title="Medical Grade Oxygen Plant">Medical Grade Oxygen Plant</a>
+                                    </li>
+
+                                    <li class="ls-dropdown">
+                                        <a href="#" title="Portable X-Ray Machine with AI & Tripod">Portable X-Ray Machine with AI & Tripod</a>
+                                    </li>
+
+                                    <li class="ls-dropdown">
+                                        <a href="#" title="Pocket/Portable ECG Machine">Pocket/Portable ECG Machine</a>
+                                    </li>
+
+                                    <li class="ls-dropdown">
+                                        <a href="#" title="Multipara Monitor">Multipara Monitor</a>
+                                    </li>
+
+                                    <li class="ls-dropdown">
+                                        <a href="#" title="Lab Furniture">Lab Furniture</a>
+                                    </li>
+
+                                    <li class="ls-dropdown">
+                                        <a href="#" title="Hospital Furniture">Hospital Furniture</a>
+                                    </li>
+
+                                    <li class="ls-dropdown">
+                                        <a href="#" title="Dialysis Machines">Dialysis Machines</a>
+                                    </li>
+
+                                    <li class="ls-dropdown">
+                                        <a href="#" title="Portable Lab">Portable Lab</a>
+                                    </li>
+
+                                    <li class="ls-dropdown">
+                                        <a href="#" title="Health ATM">Health ATM</a>
+                                    </li>
+
+                                    <li class="ls-dropdown">
+                                        <a href="#" title="Linear Accelerator">Linear Accelerator</a>
+                                    </li>
+
+                                    <li class="ls-dropdown">
+                                        <a href="#" title="Mammography Machine">Mammography Machine</a>
+                                    </li>
+
+                                    <li class="ls-dropdown">
+                                        <a href="#" title="Breast Screening Device">Breast Screening Device</a>
+                                    </li>
+
 
 
 
@@ -179,7 +182,7 @@
                                 </ul>
                             </li>
 
-                            <li><a href="#" title="Blog">Blog</a></li>
+                            <li><a href="blog.php" title="Blog">Blog</a></li>
                             <li><a href="#" title="Faq">Faq</a></li>
                             <li><a href="#" title="Faq">Certificate</a></li>
                             <li><a href="#" title="Contact">Contact</a></li>

@@ -18,11 +18,11 @@
     <main>
 
         <!-- ===== Breadcrumb Hero (bc01) ===== -->
-        <div class="img-breadcum">
+       <div class="img-breadcum">
             <div class="container">
-                <img src="https://media.istockphoto.com/id/1431914113/photo/close-up-of-drilling-hole-to-material.jpg?s=612x612&w=0&k=20&c=naGK65RFgzEjXJ5IO5-xOi386JXDRJeD64S9V1oIvMw=" loading="lazy"  decoding="async" fetchpriority="low" title="About Us" alt="About Us" />
-                <div class="sub-tt">ultratouch</div>
-                <h1 class="tt">ultratouch</h1>
+                <img src="https://media.istockphoto.com/id/2171125786/photo/human-heart-on-ecg-background-3d-illustration.jpg?s=612x612&w=0&k=20&c=PZapfRzXsAUfOZbJmFQZ7wRWHVVQKLkcZ_q2ARiz2q0=" loading="lazy" decoding="async" title="About Us" alt="About Us" />
+                <div class="sub-tt">Shelves Tech Private Limited</div>
+                <h1 class="tt">Shelves Tech Private Limited</h1>
             </div>
         </div>
         <div class="breadcum-sec">

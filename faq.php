@@ -18,11 +18,11 @@
     <main>
 
         <!-- ===== Breadcrumb Hero (bc01) ===== -->
-        <div class="img-breadcum">
+       <div class="img-breadcum">
             <div class="container">
-                <img src="https://media.istockphoto.com/id/1365089167/photo/water-is-pouring-from-the-shower-head-into-the-shower-room.jpg?s=612x612&w=0&k=20&c=uv_f98kU5XMDJdHDUiU58xQDu6DIeeLKdGF4ys97CE0=" title="About Us" alt="About Us" />
-                <h1 class="sub-tt">Speed Bath Tech</h1>
-                <h2 class="tt">Speed Bath Tech</h2>
+                <img src="https://media.istockphoto.com/id/2171125786/photo/human-heart-on-ecg-background-3d-illustration.jpg?s=612x612&w=0&k=20&c=PZapfRzXsAUfOZbJmFQZ7wRWHVVQKLkcZ_q2ARiz2q0=" loading="lazy" decoding="async" title="About Us" alt="About Us" />
+                <div class="sub-tt">Shelves Tech Private Limited</div>
+                <h1 class="tt">Shelves Tech Private Limited</h1>
             </div>
         </div>
         <div class="breadcum-sec">

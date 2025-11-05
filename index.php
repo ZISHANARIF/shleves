@@ -529,7 +529,7 @@
       <div class="container">
         <div class="row wow fadeInUp animated" data-wow-delay=".1s">
           <div class="col-lg-12">
-            <div class="section-title text-light">Indsutry where we <span class="colordhead">Served</span> </div>
+            <div class="section-title text-light">OUR <span class="colordhead">EXPERTISE</span> </div>
           </div>
         </div>
 
@@ -544,10 +544,12 @@
                   </svg>
                 </div>
 
-                <div class="leadsuresubheading ">Transportation & <span class="colordhead"> Distribution</span></div>
+                <div class="leadsuresubheading ">Healthcare Turnkey <span class="colordhead">Projects</span></div>
                 <p class="leadsurepara ">
-                  By specializing in the transportation of goods in and around the
-                  Midwestern United States, we are able...
+                  We undertake complete hospital setup projects, including design, construction, and outfitting of new
+                  facilities, as well as expansion and modernization of existing ones. Our holistic approach ensures
+                  seamless integration of all components, delivering fully functional and future-ready healthcare
+                  environments.
                 </p>
               </div>
             </div>
@@ -563,10 +565,11 @@
                   </svg>
                 </div>
 
-                <div class="leadsuresubheading ">Oil & <span class="colordhead"> Gas exploited</span></div>
+                <div class="leadsuresubheading ">Medical Equipment <span class="colordhead">Solutions</span></div>
                 <p class="leadsurepara ">
-                  We are a leading explorer for new oil and gas fields. We do this not
-                  only to replenish the reserves we produce from current..
+                  We provide a comprehensive range of advanced medical equipment from world-renowned
+                  manufacturers and make in India manufactures, ensuring the highest standards of quality and
+                  performance. Our offerings include:
                 </p>
               </div>
             </div>
@@ -578,162 +581,162 @@
 
     <!-- *******************other industry we serve section code***************** -->
 
-     <section class="projects-section leadsure">
-    <div class="container">
+    <section class="projects-section leadsure">
+      <div class="container">
 
-      <div class="row justify-content-center">
-        <div class="col-lg-8 text-center wow fadeInUp animated" data-wow-delay=".1s">
-          <div class="eyebrow-section">[ OUR PRODUCTS ]</div>
-          <div class="section-title">from Other project section</div>
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center wow fadeInUp animated" data-wow-delay=".1s">
+            <div class="eyebrow-section">[ OUR PRODUCTS ]</div>
+            <div class="section-title">from Other project section</div>
+          </div>
+        </div>
+
+
+        <ul class="nav nav-tabs project-tabs justify-content-center wow fadeInLeft animated" data-wow-delay=".1s" id="projectsTab" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="transport-tab" data-bs-toggle="tab"
+              data-bs-target="#transport-tab-pane" type="button" role="tab"
+              aria-controls="transport-tab-pane" aria-selected="true">Transportation</button>
+          </li>
+
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="Medical-tab" data-bs-toggle="tab"
+              data-bs-target="#Medical-tab-pane" type="button" role="tab"
+              aria-controls="Medical-tab-pane" aria-selected="false">Medical</button>
+          </li>
+
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="college-tab" data-bs-toggle="tab"
+              data-bs-target="#college-tab-pane" type="button" role="tab"
+              aria-controls="college-tab-pane" aria-selected="false">University</button>
+          </li>
+
+
+        </ul>
+
+        <div class="tab-content wow fadeInUp animated" data-wow-delay=".1s" id="projectsTabContent">
+
+          <div class="tab-pane fade show active" id="transport-tab-pane" role="tabpanel"
+            aria-labelledby="transport-tab" tabindex="0">
+
+            <div class="row g-4 justify-content-center">
+
+              <!-- Card 1 -->
+              <div class="col-lg-6 col-md-6 col-12">
+                <a href="#" class="service-card-horizontal">
+                  <div class="row g-0">
+                    <div class="col-md-5">
+                      <div class="image-wrapper">
+                        <img src="https://media.istockphoto.com/id/1382384327/photo/bangalore-or-bengaluru.jpg?s=612x612&w=0&k=20&c=MPlI0Z3GfvkuzL5i2tHefcDDOsYNGevkr39lGEjAoR4="
+                          loading="lazy" decoding="async" alt="Shower" class="card-image">
+                        <div class="image-overlay"></div>
+                      </div>
+                    </div>
+                    <div class="col-md-7">
+                      <div class="card-body">
+                        <div class="zis1">Hospital Equipment – Precision, Safety, and Reliability by Shelves</div>
+                        <p class="leadsurepara">Shelves is a trusted name in manufacturing and supplying high-quality hospital equipment designed to meet the ever-evolving needs of the healthcare industry. Based in Mumbai, we provide advanced medical and hospital solutions that ensure safety, comfort, and reliability for patients and healthcare professionals alike.</p>
+
+                      </div>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Card 2 -->
+              <div class="col-lg-6 col-md-6 col-12">
+                <a href="#" class="service-card-horizontal">
+                  <div class="row g-0">
+                    <div class="col-md-5">
+                      <div class="image-wrapper">
+                        <img src="https://media.istockphoto.com/id/1307527527/photo/city-traffic-in-india.jpg?s=612x612&w=0&k=20&c=VnlG3304Sl8DJEfC6nByDrh8gp0mECajbyVeZ8F1fbI="
+                          loading="lazy" decoding="async" alt="Shower" class="card-image">
+                        <div class="image-overlay"></div>
+                      </div>
+                    </div>
+                    <div class="col-md-7">
+                      <div class="card-body">
+                        <div class="zis1">Hospital Equipment – Precision, Safety, and Reliability by Shelves</div>
+                        <p class="leadsurepara">Shelves is a trusted name in manufacturing and supplying high-quality hospital equipment designed to meet the ever-evolving needs of the healthcare industry. Based in Mumbai, we provide advanced medical and hospital solutions that ensure safety, comfort, and reliability for patients and healthcare professionals alike.</p>
+
+                      </div>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- 🟢 OVERHEAD SHOWER -->
+          <div class="tab-pane fade" id="Medical-tab-pane" role="tabpanel"
+            aria-labelledby="Medical-tab" tabindex="0">
+
+            <div class="row g-4 justify-content-center">
+
+
+              <div class="col-lg-6 col-md-6 col-12">
+                <a href="#" class="service-card-horizontal">
+                  <div class="row g-0">
+                    <div class="col-md-5">
+                      <div class="image-wrapper">
+                        <img src="https://media.istockphoto.com/id/1610685617/photo/robotic-assisted-surgery-machine-in-operating-room.jpg?s=612x612&w=0&k=20&c=q759wZQJh3PPhugZCSdrHYCXGd7IWlUFd8m5kMfHyRs="
+                          loading="lazy" decoding="async" alt="Overhead Shower" class="card-image">
+                        <div class="image-overlay"></div>
+                      </div>
+                    </div>
+                    <div class="col-md-7">
+                      <div class="card-body">
+                        <div class="zis1">Hospital Equipment – Precision, Safety, and Reliability by Shelves</div>
+                        <p class="leadsurepara">Shelves is a trusted name in manufacturing and supplying high-quality hospital equipment designed to meet the ever-evolving needs of the healthcare industry. Based in Mumbai, we provide advanced medical and hospital solutions that ensure safety, comfort, and reliability for patients and healthcare professionals alike.</p>
+
+                      </div>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- 🟢 RAIN SHOWER -->
+          <div class="tab-pane fade" id="college-tab-pane" role="tabpanel"
+            aria-labelledby="college-tab" tabindex="0">
+
+            <div class="row g-4 justify-content-center">
+
+              <div class="col-lg-6 col-md-6 col-12">
+                <a href="#" class="service-card-horizontal">
+                  <div class="row g-0">
+                    <div class="col-md-5">
+                      <div class="image-wrapper">
+                        <img src="https://media.istockphoto.com/id/541577650/photo/students-go-to-campus-through-park.jpg?s=612x612&w=0&k=20&c=fNmEJh5s0X-0ddiBGEuyxN6HQhNIwEAQVIAlq0txFvU="
+                          loading="lazy" decoding="async" alt="Overhead Shower" class="card-image">
+                        <div class="image-overlay"></div>
+                      </div>
+                    </div>
+                    <div class="col-md-7">
+                      <div class="card-body">
+                        <div class="zis1">Hospital Equipment – Precision, Safety, and Reliability by Shelves</div>
+                        <p class="leadsurepara">Shelves is a trusted name in manufacturing and supplying high-quality hospital equipment designed to meet the ever-evolving needs of the healthcare industry. Based in Mumbai, we provide advanced medical and hospital solutions that ensure safety, comfort, and reliability for patients and healthcare professionals alike.</p>
+
+                      </div>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+            </div>
+          </div>
+
+
+
+
+
+
         </div>
       </div>
-
-
-      <ul class="nav nav-tabs project-tabs justify-content-center wow fadeInLeft animated" data-wow-delay=".1s" id="projectsTab" role="tablist">
-        <li class="nav-item" role="presentation">
-          <button class="nav-link active" id="transport-tab" data-bs-toggle="tab"
-            data-bs-target="#transport-tab-pane" type="button" role="tab"
-            aria-controls="transport-tab-pane" aria-selected="true">Transportation</button>
-        </li>
-
-        <li class="nav-item" role="presentation">
-          <button class="nav-link" id="Medical-tab" data-bs-toggle="tab"
-            data-bs-target="#Medical-tab-pane" type="button" role="tab"
-            aria-controls="Medical-tab-pane" aria-selected="false">Medical</button>
-        </li>
-
-        <li class="nav-item" role="presentation">
-          <button class="nav-link" id="college-tab" data-bs-toggle="tab"
-            data-bs-target="#college-tab-pane" type="button" role="tab"
-            aria-controls="college-tab-pane" aria-selected="false">University</button>
-        </li>
-
-       
-      </ul>
-
-      <div class="tab-content wow fadeInUp animated" data-wow-delay=".1s" id="projectsTabContent">
-
-        <div class="tab-pane fade show active" id="transport-tab-pane" role="tabpanel"
-          aria-labelledby="transport-tab" tabindex="0">
-
-          <div class="row g-4 justify-content-center">
-            
-            <!-- Card 1 -->
-            <div class="col-lg-6 col-md-6 col-12">
-              <a href="#" class="service-card-horizontal">
-                <div class="row g-0">
-                  <div class="col-md-5">
-                    <div class="image-wrapper">
-                      <img src="https://media.istockphoto.com/id/1382384327/photo/bangalore-or-bengaluru.jpg?s=612x612&w=0&k=20&c=MPlI0Z3GfvkuzL5i2tHefcDDOsYNGevkr39lGEjAoR4="
-                        loading="lazy" decoding="async" alt="Shower" class="card-image">
-                      <div class="image-overlay"></div>
-                    </div>
-                  </div>
-                  <div class="col-md-7">
-                    <div class="card-body">
-                      <div class="zis1">Hospital Equipment – Precision, Safety, and Reliability by Shelves</div>
-                      <p class="leadsurepara">Shelves is a trusted name in manufacturing and supplying high-quality hospital equipment designed to meet the ever-evolving needs of the healthcare industry. Based in Mumbai, we provide advanced medical and hospital solutions that ensure safety, comfort, and reliability for patients and healthcare professionals alike.</p>
-                     
-                    </div>
-                  </div>
-                </div>
-              </a>
-            </div>
-
-            <!-- Card 2 -->
-            <div class="col-lg-6 col-md-6 col-12">
-              <a href="#" class="service-card-horizontal">
-                <div class="row g-0">
-                  <div class="col-md-5">
-                    <div class="image-wrapper">
-                      <img src="https://media.istockphoto.com/id/1307527527/photo/city-traffic-in-india.jpg?s=612x612&w=0&k=20&c=VnlG3304Sl8DJEfC6nByDrh8gp0mECajbyVeZ8F1fbI="
-                        loading="lazy" decoding="async" alt="Shower" class="card-image">
-                      <div class="image-overlay"></div>
-                    </div>
-                  </div>
-                  <div class="col-md-7">
-                    <div class="card-body">
-                      <div class="zis1">Hospital Equipment – Precision, Safety, and Reliability by Shelves</div>
-                      <p class="leadsurepara">Shelves is a trusted name in manufacturing and supplying high-quality hospital equipment designed to meet the ever-evolving needs of the healthcare industry. Based in Mumbai, we provide advanced medical and hospital solutions that ensure safety, comfort, and reliability for patients and healthcare professionals alike.</p>
-                     
-                    </div>
-                  </div>
-                </div>
-              </a>
-            </div>
-            
-          </div>
-        </div>
-
-        <!-- 🟢 OVERHEAD SHOWER -->
-        <div class="tab-pane fade" id="Medical-tab-pane" role="tabpanel"
-          aria-labelledby="Medical-tab" tabindex="0">
-
-          <div class="row g-4 justify-content-center">
-            
-          
-            <div class="col-lg-6 col-md-6 col-12">
-              <a href="#" class="service-card-horizontal">
-                <div class="row g-0">
-                  <div class="col-md-5">
-                    <div class="image-wrapper">
-                      <img src="https://media.istockphoto.com/id/1610685617/photo/robotic-assisted-surgery-machine-in-operating-room.jpg?s=612x612&w=0&k=20&c=q759wZQJh3PPhugZCSdrHYCXGd7IWlUFd8m5kMfHyRs="
-                        loading="lazy" decoding="async" alt="Overhead Shower" class="card-image">
-                      <div class="image-overlay"></div>
-                    </div>
-                  </div>
-                  <div class="col-md-7">
-                    <div class="card-body">
-                      <div class="zis1">Hospital Equipment – Precision, Safety, and Reliability by Shelves</div>
-                      <p class="leadsurepara">Shelves is a trusted name in manufacturing and supplying high-quality hospital equipment designed to meet the ever-evolving needs of the healthcare industry. Based in Mumbai, we provide advanced medical and hospital solutions that ensure safety, comfort, and reliability for patients and healthcare professionals alike.</p>
-                      
-                    </div>
-                  </div>
-                </div>
-              </a>
-            </div>
-            
-          </div>
-        </div>
-
-        <!-- 🟢 RAIN SHOWER -->
-        <div class="tab-pane fade" id="college-tab-pane" role="tabpanel"
-          aria-labelledby="college-tab" tabindex="0">
-
-          <div class="row g-4 justify-content-center">
-            
-            <div class="col-lg-6 col-md-6 col-12">
-              <a href="#" class="service-card-horizontal">
-                <div class="row g-0">
-                  <div class="col-md-5">
-                    <div class="image-wrapper">
-                      <img src="https://media.istockphoto.com/id/541577650/photo/students-go-to-campus-through-park.jpg?s=612x612&w=0&k=20&c=fNmEJh5s0X-0ddiBGEuyxN6HQhNIwEAQVIAlq0txFvU="
-                        loading="lazy" decoding="async" alt="Overhead Shower" class="card-image">
-                      <div class="image-overlay"></div>
-                    </div>
-                  </div>
-                  <div class="col-md-7">
-                    <div class="card-body">
-                      <div class="zis1">Hospital Equipment – Precision, Safety, and Reliability by Shelves</div>
-                      <p class="leadsurepara">Shelves is a trusted name in manufacturing and supplying high-quality hospital equipment designed to meet the ever-evolving needs of the healthcare industry. Based in Mumbai, we provide advanced medical and hospital solutions that ensure safety, comfort, and reliability for patients and healthcare professionals alike.</p>
-                      
-                    </div>
-                  </div>
-                </div>
-              </a>
-            </div>
-            
-          </div>
-        </div>
-
-     
-     
-     
-        
-
-      </div>
-    </div>
-  </section>
+    </section>
 
 
     <!--***************************** History slider section ************************* -->
@@ -869,107 +872,107 @@
     </section>
 
 
-      <section class="testimonials-section leadsure">
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-lg-8 text-center wow fadeInUp animated" data-wow-delay=".1s">
-          <div class="eyebrow-section">CLIENTS</div>
-          <div class="section-title">What our customers say</div>
+    <section class="testimonials-section leadsure">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center wow fadeInUp animated" data-wow-delay=".1s">
+            <div class="eyebrow-section">CLIENTS</div>
+            <div class="section-title">What our customers say</div>
+          </div>
         </div>
-      </div>
 
-      <!-- Swiper -->
-      <div class="swiper mySwiper wow fadeInUp animated" data-wow-delay=".1s">
-        <div class="swiper-wrapper">
-          
-          <!-- Slide 1 -->
-          <div class="swiper-slide">
-            <div class="testimonial-card">
-              <p class="leadsurepara">
-                "I am so happy, my dear friend, so absorbed in the exquisite sense of
-                mere tranquil existence, that I neglect my talents. I should be
-                incapable of drawing a single stroke at the present moment."
-              </p>
+        <!-- Swiper -->
+        <div class="swiper mySwiper wow fadeInUp animated" data-wow-delay=".1s">
+          <div class="swiper-wrapper">
 
-               <div class="unique-star-rating" data-rating="4">
-  <div class="unique-starM" data-star="1"></div>
-  <div class="unique-starM" data-star="2"></div>
-  <div class="unique-starM" data-star="3"></div>
-  <div class="unique-starM" data-star="4"></div>
-  <div class="unique-starM" data-star="5"></div>
-</div>
-              <div class="leadsuresubheading">- John Doe</div>
+            <!-- Slide 1 -->
+            <div class="swiper-slide">
+              <div class="testimonial-card">
+                <p class="leadsurepara">
+                  "I am so happy, my dear friend, so absorbed in the exquisite sense of
+                  mere tranquil existence, that I neglect my talents. I should be
+                  incapable of drawing a single stroke at the present moment."
+                </p>
+
+                <div class="unique-star-rating" data-rating="4">
+                  <div class="unique-starM" data-star="1"></div>
+                  <div class="unique-starM" data-star="2"></div>
+                  <div class="unique-starM" data-star="3"></div>
+                  <div class="unique-starM" data-star="4"></div>
+                  <div class="unique-starM" data-star="5"></div>
+                </div>
+                <div class="leadsuresubheading">- John Doe</div>
+              </div>
             </div>
-          </div>
-          
-          <!-- Slide 2 -->
-          <div class="swiper-slide">
-            <div class="testimonial-card">
-              <p class="leadsurepara">
-                "A wonderful serenity has taken possession of my entire soul, like
-                these sweet mornings of spring which I enjoy with my whole heart. I
-                should be incapable of drawing a single stroke."
-              </p>
 
-               <div class="unique-star-rating" data-rating="4">
-  <div class="unique-starM" data-star="1"></div>
-  <div class="unique-starM" data-star="2"></div>
-  <div class="unique-starM" data-star="3"></div>
-  <div class="unique-starM" data-star="4"></div>
-  <div class="unique-starM" data-star="5"></div>
-</div>
-              <div class="leadsuresubheading">- Jane Smith</div>
+            <!-- Slide 2 -->
+            <div class="swiper-slide">
+              <div class="testimonial-card">
+                <p class="leadsurepara">
+                  "A wonderful serenity has taken possession of my entire soul, like
+                  these sweet mornings of spring which I enjoy with my whole heart. I
+                  should be incapable of drawing a single stroke."
+                </p>
+
+                <div class="unique-star-rating" data-rating="4">
+                  <div class="unique-starM" data-star="1"></div>
+                  <div class="unique-starM" data-star="2"></div>
+                  <div class="unique-starM" data-star="3"></div>
+                  <div class="unique-starM" data-star="4"></div>
+                  <div class="unique-starM" data-star="5"></div>
+                </div>
+                <div class="leadsuresubheading">- Jane Smith</div>
+              </div>
             </div>
-          </div>
-          
-          <!-- Slide 3 (Added for loop demo) -->
-          <div class="swiper-slide">
-            <div class="testimonial-card">
-              <p class="leadsurepara">
-                "This product is amazing! It completely changed my workflow and
-                saved me hours of work every single week. Highly recommend to
-                anyone on the fence."
-              </p>
 
-               <div class="unique-star-rating" data-rating="4">
-  <div class="unique-starM" data-star="1"></div>
-  <div class="unique-starM" data-star="2"></div>
-  <div class="unique-starM" data-star="3"></div>
-  <div class="unique-starM" data-star="4"></div>
-  <div class="unique-starM" data-star="5"></div>
-</div>
-              <div class="leadsuresubheading">- Alex Johnson</div>
+            <!-- Slide 3 (Added for loop demo) -->
+            <div class="swiper-slide">
+              <div class="testimonial-card">
+                <p class="leadsurepara">
+                  "This product is amazing! It completely changed my workflow and
+                  saved me hours of work every single week. Highly recommend to
+                  anyone on the fence."
+                </p>
+
+                <div class="unique-star-rating" data-rating="4">
+                  <div class="unique-starM" data-star="1"></div>
+                  <div class="unique-starM" data-star="2"></div>
+                  <div class="unique-starM" data-star="3"></div>
+                  <div class="unique-starM" data-star="4"></div>
+                  <div class="unique-starM" data-star="5"></div>
+                </div>
+                <div class="leadsuresubheading">- Alex Johnson</div>
+              </div>
             </div>
-          </div>
-          
-          <!-- Slide 4 (Added for loop demo) -->
-          <div class="swiper-slide">
-            <div class="testimonial-card">
-              <p class="leadsurepara">
-                "The customer service was top-notch. They were responsive, helpful,
-                and went above and beyond to solve my issue. A+ experience all
-                around."
-              </p>
 
-               <div class="unique-star-rating" data-rating="4">
-  <div class="unique-starM" data-star="1"></div>
-  <div class="unique-starM" data-star="2"></div>
-  <div class="unique-starM" data-star="3"></div>
-  <div class="unique-starM" data-star="4"></div>
-  <div class="unique-starM" data-star="5"></div>
-</div>
-              <div class="leadsuresubheading">- Sarah Chen</div>
+            <!-- Slide 4 (Added for loop demo) -->
+            <div class="swiper-slide">
+              <div class="testimonial-card">
+                <p class="leadsurepara">
+                  "The customer service was top-notch. They were responsive, helpful,
+                  and went above and beyond to solve my issue. A+ experience all
+                  around."
+                </p>
+
+                <div class="unique-star-rating" data-rating="4">
+                  <div class="unique-starM" data-star="1"></div>
+                  <div class="unique-starM" data-star="2"></div>
+                  <div class="unique-starM" data-star="3"></div>
+                  <div class="unique-starM" data-star="4"></div>
+                  <div class="unique-starM" data-star="5"></div>
+                </div>
+                <div class="leadsuresubheading">- Sarah Chen</div>
+              </div>
             </div>
+
           </div>
 
-        </div>
-        
-        <!-- <div class="swiper-button-next"></div>
+          <!-- <div class="swiper-button-next"></div>
         <div class="swiper-button-prev"></div> -->
+        </div>
+
       </div>
-      
-    </div>
-  </section>
+    </section>
 
 
     <!-- ******************blog CONTENT SECTION CODE*********************************** -->

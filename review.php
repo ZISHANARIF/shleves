@@ -18,12 +18,12 @@
   <main>
     <!-- ===== Breadcrumb Hero (bc01) ===== -->
     <div class="img-breadcum">
-      <div class="container">
-        <img src="https://images.unsplash.com/photo-1725916631452-b411a5991fce?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGh5ZHJvbGljJTIwbWNoaW5lfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600" loading="lazy"  decoding="async" fetchpriority="low" title="About Us" alt="About Us" />
-        <div class="sub-tt">N. T. Associates And Trading Co.</div>
-        <div class="tt">N. T. Associates And Trading Co.</div>
-      </div>
-    </div>
+            <div class="container">
+                <img src="https://media.istockphoto.com/id/2171125786/photo/human-heart-on-ecg-background-3d-illustration.jpg?s=612x612&w=0&k=20&c=PZapfRzXsAUfOZbJmFQZ7wRWHVVQKLkcZ_q2ARiz2q0=" loading="lazy" decoding="async" title="About Us" alt="About Us" />
+                <div class="sub-tt">Shelves Tech Private Limited</div>
+                <h1 class="tt">Shelves Tech Private Limited</h1>
+            </div>
+        </div>
     <div class="breadcum-sec">
       <div class="container">
         <ul>

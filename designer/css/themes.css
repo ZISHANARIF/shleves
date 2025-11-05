@@ -351,6 +351,8 @@ header {
   fill: var(--hover-color1);
     font-weight: 600;
 
+
+
 }
 .top-bar p a:hover {
     color: var(--hover-color1);
@@ -714,13 +716,16 @@ header {
     opacity: 0;
     visibility: hidden;
     z-index: 99;
+    max-height: 520px;
     transition: all .3s ease;
     box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.2);
     background: #fff;
     color: var(--para-color);
+     scrollbar-width: thin;
     margin: 0;
     padding: 0;
     text-align: left;
+    overflow-y: auto;
 }
 
 .navigation .menu ul>li ul.ls-dropdown li {
@@ -2357,6 +2362,561 @@ main img {
       background-color: #ffffff;
       color: var(--heading-color);
     } */
+
+
+    /* *********************our highlights************ */
+.highlights-section {
+        
+            background-color: var(--bg1-color);
+            position: relative;
+            overflow: hidden;
+        }
+        .highlights-section::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            width: 45%; /* Width of the image area */
+            background-image: url('https://media.istockphoto.com/id/2171125786/photo/human-heart-on-ecg-background-3d-illustration.jpg?s=612x612&w=0&k=20&c=PZapfRzXsAUfOZbJmFQZ7wRWHVVQKLkcZ_q2ARiz2q0=');
+            background-size: cover;
+            background-position: center;
+            z-index: 1;
+        }
+
+        .highlights-section .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .highlight-box {
+            background-color: var(--bg2-color);
+            border-radius: var(--radius);
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.03);
+            height: 100%;
+            transition: all 0.3s ease;
+        }
+        
+        .highlight-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.07);
+            background-color: var(--hover-color2);
+        }
+       .highlight-box:hover .leadsuresubheading {
+  color: var(--light-color); 
+}
+        .highlight-box img {
+            width: 70px;
+            height: 70px;
+            opacity: 0.5;
+        }
+        .mission-card-wrapper {
+            position: absolute;
+            right: 0;
+            top: 18%;
+            transform: translateY(-50%);
+            width: 450px;
+            z-index: 10;
+        }
+
+        .mission-card {
+            background-color: var(--bg2-color);
+            border-radius: var(--radius);
+            padding: 30px;
+            max-height: 342px;
+            
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mission-card .card-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+           
+        }
+        .mission-card .card-header img{
+                 width: 50px;
+            height: 50px;
+        }
+
+        /*--------------------------------
+        # Responsive (Mobile)
+        --------------------------------*/
+        @media (max-width: 991.98px) {
+            /* Hide the image background on mobile */
+            .highlights-section::after {
+                display: none;
+            }
+
+            /* Make the card static */
+            .mission-card-wrapper {
+                position: static;
+                transform: none;
+                width: 100%;
+                /* Add space between grid and card */
+                margin-top: 40px; 
+            }
+        }
+
+
+        
+
+
+        
+/* ***************advantges section code********************* */
+
+
+.advantages-section {
+    background-color: var(--bg2-color);
+    position: relative;
+    overflow: hidden;
+}
+
+.advantages-section::before,
+.advantages-section::after {
+    content: '';
+    position: absolute;
+    width: 400px;
+    height: 100%;
+    /* URL-encoded SVG for a simple vector grid */
+    background-image: url('https://media.istockphoto.com/id/2155264224/vector/structure-of-simple-molecule-of-medicine-icon.jpg?s=612x612&w=0&k=20&c=dlTlTHcDQ_KaSMZdVosWbXiq5mqDt-54FdwYYj0FlSc=');
+    background-repeat: no-repeat;
+    background-color: transparent;
+    /* Very faint */
+    opacity: 0.1;
+    z-index: 0;
+    animation: bounceY 4s 
+ease-in-out infinite;
+}
+
+
+/* Position for bottom-right vector */
+.advantages-section::after {
+    bottom: -90px;
+    right: 80px;
+    transform: rotate(125deg);
+
+}
+
+/* Ensure content stays above the backgrounds */
+.advantages-section .container-fluid {
+    position: relative;
+    z-index: 2;
+}
+
+
+/* Central Image */
+.advantage-image {
+    border-radius: 50%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+.advantage-item .leadsuresubheading{
+    color: var(--primary-color);
+}
+
+
+
+/* ************************working process section code************************* */
+
+.working-process-section {
+    /* Using a dark, textured background image as requested */
+    background-image: url('https://templates.thememodern.com/theratio/images/bg//bg2-process.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+
+
+/* Individual Step Styling */
+.process-step {
+    position: relative;
+    padding-top: 40px;
+    /* For mobile stacking */
+    margin-bottom: 30px;
+}
+
+.process-step .step-number {
+    position: absolute;
+    top: -37px;
+    left: 39%;
+    transform: translateX(-50%);
+    font-size: 82px;
+    font-weight: 700;
+
+    color: rgba(197, 78, 14, 0.4);
+    z-index: 1;
+}
+
+.process-step .step-icon-wrapper {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px auto;
+    /* Inactive state (default) */
+    background-color: var(--secondary-color);
+
+    color: var(--light-color);
+    border: 1px solid var(--white);
+    /* Subtle border */
+    font-size: 36px;
+    position: relative;
+    z-index: 2;
+    transition: all 0.3s ease;
+}
+
+/* Active state styling */
+.process-step.active .step-icon-wrapper {
+    background-color: var(--bg1-color);
+    color: var(--primary-color);
+    border-color: var(--bg1-color);
+}
+
+.process-step .step-title {
+    color: var(--light-color);
+    font-size: var(--heading-size);
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.process-step .step-icon-wrapper:hover {
+    background-color: var(--hover-color1);
+    color: var(--light-color);
+    border-color: var(--hover-color2);
+
+}
+
+
+
+/* Bottom Description */
+.working-process-section .section-description {
+    color: var(--light-color);
+    font-size: var(--para-size);
+    line-height: 1.7;
+
+    margin-top: 20px;
+}
+
+
+/* *********************product section code********************* */
+
+.ultproducts-section {
+    background-color: var(--bg2-color);
+}
+
+.ultproducts-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: var(--radius);
+    background-color: var(--bg1-color);
+}
+
+.card-footer {
+    background-color: var(--bg1-color);
+}
+
+.ultproducts-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1) !important;
+}
+
+.ultproducts-img-ratio {
+    position: relative;
+    width: 100%;
+    padding-top: 100%;
+    overflow: hidden;
+}
+
+.ultproducts-img-ratio img {
+    aspect-ratio: 1 / 1;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.ultproducts-img-container {
+    overflow: hidden;
+}
+
+.ultproducts-img-top {
+    transition: transform 0.4s ease;
+}
+
+.ultproducts-card:hover .ultproducts-img-top {
+    transform: scale(1.05);
+}
+
+.ultproducts-link {
+    color: var(--btn-color2);
+    font-size: var(--para-size);
+}
+
+.ultproducts-link svg {
+    color: var(--primary-color);
+}
+
+.ultproducts-link:hover {
+    color: var(--hover-color2);
+}
+
+.ultproducts-title-link {
+    text-decoration: none;
+}
+
+.ultproducts-title:hover {
+    color: var(--hover-color2);
+}
+
+
+/* *********************category page section code************************** */
+.lab-section {
+    background-color: var(--bg2-color);
+}
+
+.content-section {
+    width: 100%;
+}
+
+.left-content-wrapper {
+    float: right;
+    max-width: 400px;
+    width: 100%;
+    margin-left: 1.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid var(--secondary-color);
+}
+
+.image-container {
+    aspect-ratio: 1/1;
+    position: relative;
+    width: 100%;
+    padding-bottom: 100%;
+    overflow: hidden;
+    border-radius: 0;
+    margin-bottom: 20px;
+}
+
+.image-container img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.main-img {
+      object-fit: cover;
+      display: block;
+      margin: auto;
+    }
+
+    .multi-imgs {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .multi-imgs .imgs {
+      border: 1px solid var(--primary-color);
+      width: 55px;
+      height: 55px;
+      cursor: pointer;
+      overflow: hidden;
+      border-radius: 4px;
+      transition: all 0.3s ease;
+    }
+
+    .multi-imgs .imgs img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .multi-imgs .imgs.active {
+      border: 2px solid var(--primary-color);
+      transform: scale(1.05);
+    }
+
+    .multi-imgs .imgs.youTube a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+      background-color: #f70000;
+    }
+
+    .multi-imgs .imgs.youTube a svg {
+      width: 30px;
+      height: 30px;
+      color: white;
+    }
+
+
+
+.product-description p,
+.product-description li,
+.product-description ul {
+    line-height: 1.6;
+    text-align: justify;
+    margin-bottom: 6px;
+}
+.button-container {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin-bottom: 20px;
+}
+
+
+
+        /* ************************BLOG DETIL PAGE SECTION************************************ */
+.blog-section105{
+    background-color: var(--bg2-color);
+}
+
+.main-content105 {
+            background-color: var(--bg1-color);
+            padding: 2rem;
+            border: 1px solid var(--border-color);
+        }
+        
+        @media (max-width: 767.98px) {
+            .main-content105 {
+                padding: 1.5rem;
+            }
+        }
+
+        .blog-title-wrapper105 {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            margin-bottom: 10px;
+        }
+        
+        .blog-title-wrapper105 .title-icon105 {
+            flex-shrink: 0;
+            width: 24px;
+            height: 24px;
+            margin-top: 0.5rem;
+        }
+
+        .blog-title105 {
+            font-size: 2.25rem;
+            font-weight: 900;
+            color: var(--heading-color);
+            line-height: 1.3;
+        }
+
+        .blog-image105 {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            border-radius:var(--radius) ;
+            margin-bottom: 2rem;
+        }
+       .post-dateX {
+    font-size: var(--para-size);
+    color: var(--para-color);
+    font-weight: 600;
+}
+            /* --- NEW/MODIFIED STYLE FOR THE DATE --- */
+        .blog-meta105 {
+            /* margin-top: 1rem;
+            margin-bottom: 1rem; */
+            color: var(--primary-color);
+            font-size: var(--para-size);
+            display: flex;
+            font-weight: 700;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .blog-meta105 .meta-icon {
+            width: 16px;
+            height: 16px;
+        }
+        
+
+      
+
+        /* --- Sidebar --- */
+        .sidebar105 .widget105 {
+            background-color: var(--bg1-color);
+            padding: 1.5rem;
+            border: 1px solid var(--bg2-color);
+        }
+        
+        .widget-title105 {
+            font-size: var(--heading-size);
+            font-weight: 600;
+            color: var(--heading-color);
+            padding-bottom: 0.75rem;
+           margin-bottom: 10px;
+            border-bottom: 1px solid var(--primary-color);
+        }
+
+        .related-blogs-list105 {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .related-post-item105 {
+            display: flex;
+            gap: 1rem;
+        }
+        
+        .related-post-item105:not(:last-child) {
+            margin-bottom: 1rem;
+        }
+
+        .related-post-item105 img {
+            aspect-ratio: 4 / 3;
+    width: 100%;
+    height: auto;
+            border-radius: var(--radius)
+        }
+
+        .related-post-item105 .post-title105 {
+            font-weight: 700;
+            line-height: 1.6;
+
+            font-size: var(--para-size);
+            
+        }
+
+        .related-post-item105 .post-title105 a {
+            text-decoration: none;
+            color: var(--heading-color);
+            transition: color 0.3s ease;
+        }
+        
+        .related-post-item105 .post-title105 a:hover {
+            color: var(--hover-color1);
+        }
+
+
+
 
 
 

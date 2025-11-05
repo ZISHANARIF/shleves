@@ -20,9 +20,9 @@
         <!-- ===== Breadcrumb Hero (bc01) ==Speed Bath Tech=== -->
         <div class="img-breadcum">
             <div class="container">
-                <img src="https://media.istockphoto.com/id/1394287688/photo/carpenter-shopping-in-hardware-store.jpg?s=612x612&w=0&k=20&c=2REACyiwXzjiTOe3J_rg4Ek6DHhq6f-bLvMnWkvHfeA=" loading="lazy"  decoding="async" fetchpriority="high" title="About Us" alt="About Us" />
-                <div class="sub-tt">ultratouch</div>
-                <h1 class="tt">ultratouch</h1>
+                <img src="https://media.istockphoto.com/id/2171125786/photo/human-heart-on-ecg-background-3d-illustration.jpg?s=612x612&w=0&k=20&c=PZapfRzXsAUfOZbJmFQZ7wRWHVVQKLkcZ_q2ARiz2q0=" loading="lazy" decoding="async" title="About Us" alt="About Us" />
+                <div class="sub-tt">Shelves Tech Private Limited</div>
+                <h1 class="tt">Shelves Tech Private Limited</h1>
             </div>
         </div>
         <div class="breadcum-sec">

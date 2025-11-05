@@ -19,9 +19,9 @@
     <!-- ===== Breadcrumb Hero (bc01) ===== -->
     <div class="img-breadcum">
       <div class="container">
-        <img src="https://media.istockphoto.com/id/1224113576/photo/tool.jpg?s=612x612&w=0&k=20&c=_Y92wARA3Kp0_Q2KSSP6eHTfT26TYOtEAYje_OAtvYE=" loading="lazy" decoding="async" title="About Us" alt="About Us" />
-        <div class="sub-tt">Ultra Touch</div>
-        <div class="tt">Ultra Touch</div>
+        <img src="https://media.istockphoto.com/id/485168018/photo/capsules-pills-tablets.jpg?s=612x612&w=0&k=20&c=rH_T1KfU1WvMLXa616VGHReUipfTav1p5UwdNSplkIM=" loading="lazy" decoding="async" title="About Us" alt="About Us" />
+        <div class="sub-tt">Shelves Tech Private Limited</div>
+        <div class="tt">Shelves Tech Private Limited</div>
       </div>
     </div>
     <div class="breadcum-sec">
@@ -45,20 +45,98 @@
           <div class="col-lg-6">
             <div class="ps-lg-4 leadseo">
               <div class="eyebrow-section">[ About Us ]</div>
-              <div class="leadsureheading">Ultra Touch Power Tool – Trusted Manufacturer in Mumbai</div>
+              <div class="leadsureheading">Hospital Equipment – Precision, Safety, and Reliability by Shelves</div>
               <p>
-                Ultra Touch Power Tool is one of the leading manufacturers and suppliers of premium hardware tools in Mumbai. We specialize in producing high-quality screwdrivers, nuts, bolts, wrenches, and other precision-engineered tools </p>
+                At Shelves Tech Private Limited, we are driven by a commitment to excellence, innovation, and
+                customer satisfaction. We combine our technical expertise with a deep understanding of healthcare
+                needs to deliver sustainable and impactful solutions. Our dedicated team of engineers, project
+                managers, and healthcare specialists works closely with clients to understand their unique
+                requirements and deliver tailored solutions that exceed expectations.
               <p>
-                designed for both industrial and household use. Known for durability, accuracy, and ergonomic design, our tools are crafted to meet the needs of professionals, technicians, and DIY users across Mumbai and nearby regions.
-              </p>
+                Our success is demonstrated through a robust portfolio of completed projects with diverse clients
+                across multiple continents, reflecting our ability to adapt to varying regulatory environments and
+                logistical challenges </p>
             </div>
           </div>
 
           <div class="col-lg-6">
             <div class="position-relative hero-about-image">
-              <img src="https://media.istockphoto.com/id/1157321518/photo/work-tools-on-the-garage-wall-and-work-table.jpg?s=612x612&w=0&k=20&c=1RhKu9za7f77eQ1f8CQEy2zIc8wxOjfoltOuX8kam40=" class="img-fluid" loading="lazy" decoding="async" alt="A modern and clean medical clinic interior with a dental chair and equipment.">
+              <img src="https://media.istockphoto.com/id/1325204361/photo/fragile-brain-care.jpg?s=612x612&w=0&k=20&c=oAj-fss_kRvQ2Y4BgQUHojcO-3VibILeF_TxzIA-nHI=" class="img-fluid" loading="lazy" decoding="async" alt="A modern and clean medical clinic interior with a dental chair and equipment.">
 
 
+            </div>
+          </div>
+
+
+
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+
+
+    <!-- ***********************mission vision SECTION CODE************************************* -->
+    <section class="advantages-section leadsure">
+      <div class="container-fluid">
+
+        <div class="row justify-content-center  wow fadeInDown animated" data-wow-delay=".1s">
+          <div class="col-lg-8 text-center">
+            <div class="section-title"> Specialized Lab Setup & Integration
+            </div>
+          </div>
+        </div>
+
+        <div class="row align-items-center  wow fadeInLeft animated" data-wow-delay=".1s">
+
+          <div class="col-lg-4">
+            <div class="advantage-item text-center text-lg-end mb-5">
+
+              <div class="leadsuresubheading">Hospital Laboratories</div>
+              <p class="leadsurepara">
+                Setting up clinical pathology, microbiology,
+                biochemistry, and other specialized labs within
+                hospitals, ensuring efficient workflow and
+                accurate diagnostics.
+              </p>
+            </div>
+            <div class="advantage-item text-center text-lg-end">
+
+              <div class="leadsuresubheading">Research Centers</div>
+              <p class="leadsurepara">
+                Developing and equipping state-of-the-art
+                research laboratories for scientific inquiry and
+                innovation.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 my-5 my-lg-0">
+            <img src="https://media.istockphoto.com/id/2231418559/vector/blood-samples-in-test-tubes-with-dropper-illustration.jpg?s=612x612&w=0&k=20&c=pk3R9-pxFcfjYJRR5t4pVqJTe0Kniv5XEX7gFpGN9UM="
+              class="img-fluid advantage-image" loading="lazy" decoding="async" alt="Spiral Staircase">
+          </div>
+
+          <div class="col-lg-4">
+            <div class="advantage-item text-center text-lg-start mb-5">
+
+              <div class="leadsuresubheading">University Laboratories</div>
+              <p class="leadsurepara">
+                Creating and upgrading academic and teaching
+                laboratories for medical, scientific, and allied
+                health programs.
+              </p>
+            </div>
+            <div class="advantage-item text-center text-lg-start">
+
+              <div class="leadsuresubheading">Defence Laboratories</div>
+              <p class="leadsurepara">
+                We supply a full spectrum of hospital equipment, including operation theatre (OT) lights, multi-para
+                monitors, tables, sterilization equipment, and more.
+              </p>
             </div>
           </div>
 
@@ -66,238 +144,64 @@
       </div>
     </section>
 
-    <section class="philosophy-section leadsure">
-      <div class="container">
 
-        <div class="row">
-          <div class="col-12 text-center">
-            <div class="eyebrow-section text-light">[ COMPANY STRATEGY ]</div>
-            <div class="section-title text-light">Our Philosophy</div>
-          </div>
-        </div>
-
-        <div class="row justify-content-center">
-
-                <div class="col-lg-4 col-md-6 col-12 mb-4">
-                    <div class="flip-card">
-                        <div class="flip-card-inner">
-                            
-                            <div class="flip-card-front d-flex flex-column justify-content-center align-items-center p-4">
-                                <img src="https://templates.thememodern.com/theratio/images/support1.jpg" class="card-front-img" alt="Missions Background">
-                                <div class="card-front-content text-center">
-                                    <div class="card-front-icon-wrapper">
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="currentColor" class="bi bi-bullseye" viewBox="0 0 16 16">
-                                            <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16" />
-                                            <path d="M8 13A5 5 0 1 1 8 3a5 5 0 0 1 0 10m0 1A6 6 0 1 0 8 2a6 6 0 0 0 0 12" />
-                                            <path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6m0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8" />
-                                            <path d="M9.5 8a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0" />
-                                        </svg>
-                                    </div>
-                                    <div class="leadsureheading text-light">Our Missions</div>
-                                </div>
-                            </div>
-                            
-                            <div class="flip-card-back d-flex flex-column justify-content-center align-items-center p-4">
-                                <p class="leadsurepara text-light text-center">
-                                    To deliver innovative and sustainable design solutions that exceed client expectations and positively impact communities.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 col-12 mb-4">
-                    <div class="flip-card">
-                        <div class="flip-card-inner">
-                            
-                            <div class="flip-card-front d-flex flex-column justify-content-center align-items-center p-4">
-                                <img src="https://templates.thememodern.com/theratio/images/support2.jpg" class="card-front-img" alt="Vision Background">
-                                <div class="card-front-content text-center">
-                                    <div class="card-front-icon-wrapper">
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="currentColor" class="bi bi-chat-square-heart" viewBox="0 0 16 16">
-                                            <path d="M14 1a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1h-2.5a2 2 0 0 0-1.6.8L8 14.333 6.1 11.8a2 2 0 0 0-1.6-.8H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM2 0a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2.5a1 1 0 0 1 .8.4l1.9 2.533a1 1 0 0 0 1.6 0l1.9-2.533a1 1 0 0 1 .8-.4H14a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z" />
-                                            <path d="M8 3.993c1.664-1.711 5.825 1.283 0 5.132-5.825-3.85-1.664-6.843 0-5.132" />
-                                        </svg>
-                                    </div>
-                                    <div class="leadsureheading text-light">Our Vision</div>
-                                </div>
-                            </div>
-                            
-                            <div class="flip-card-back d-flex flex-column justify-content-center align-items-center p-4">
-                                <p class="leadsurepara text-light text-center">
-                                    To be a globally recognized leader in architectural design, known for our creativity, integrity, and commitment to excellence.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 col-12 mb-4">
-                    <div class="flip-card">
-                        <div class="flip-card-inner">
-                            
-                            <div class="flip-card-front d-flex flex-column justify-content-center align-items-center p-4">
-                                <img src="https://templates.thememodern.com/theratio/images/support3.jpg" class="card-front-img" alt="Values Background">
-                                <div class="card-front-content text-center">
-                                    <div class="card-front-icon-wrapper">
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="currentColor" class="bi bi-gem" viewBox="0 0 16 16">
-                                            <path d="M3.1.7a.5.5 0 0 1 .4-.2h9a.5.5 0 0 1 .4.2l2.976 3.974c.149.185.156.45.01.644L8.4 15.3a.5.5 0 0 1-.8 0L.1 5.3a.5.5 0 0 1 0-.6zm11.386 3.785-1.806-2.41-.776 2.413zm-3.633.004.961-2.989H4.186l.963 2.995zM5.47 5.495 8 13.366l2.532-7.876zm-1.371-.999-.78-2.422-1.818 2.425zM1.499 5.5l5.113 6.817-2.192-6.82zm7.889 6.817 5.123-6.83-2.928.002z" />
-                                        </svg>
-                                    </div>
-                                    <div class="leadsureheading text-light">Our Values</div>
-                                </div>
-                            </div>
-                            
-                            <div class="flip-card-back d-flex flex-column justify-content-center align-items-center p-4">
-                                <p class="leadsurepara text-light text-center">
-                                    Creativity, Collaboration, Integrity, and Sustainability are the core principles that guide every project we undertake.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>  
-      </div>
-    </section>
-
-
-     <!-- browse by category section code -->
-    <section class="category-section leadsure">
-      <div class="container wow fadeInLeft animated" data-wow-delay=".1s">
-
-        <div class="row">
-          <div class="col-12 text-center">
-            <div class="section-title">Ultra Touch Power Tool – Power Meets Precision</div>
-          </div>
-        </div>
-
-        <div class="row row-cols-2 row-cols-md-3 row-cols-lg-6 g-4">
-
-          <div class="col">
-            <a href="#" class="category-item text-center">
-              <div class="category-icon-wrapper">
-                <img src="./designer/images/1angle.webp">
-              </div>
-              <div class="leadsuresubheading">Angle Grinder</div>
-            </a>
-          </div>
-
-          <div class="col">
-            <a href="#" class="category-item text-center">
-              <div class="category-icon-wrapper">
-                <img src="./designer/images/2marble.webp">
-
-              </div>
-              <div class="leadsuresubheading">Marble Cutter</div>
-            </a>
-          </div>
-
-         
-
-          <div class="col">
-            <a href="#" class="category-item text-center">
-              <div class="category-icon-wrapper">
-                <img src="./designer/images/4CuttingWheel.webp">
-
-              </div>
-              <div class="leadsuresubheading">Cutting Wheel</div>
-            </a>
-          </div>
-
-          <div class="col">
-            <a href="#" class="category-item text-center">
-              <div class="category-icon-wrapper">
-                <img src="./designer/images/5HammerDrill.webp">
-
-              </div>
-              <div class="leadsuresubheading">Hammer Drill</div>
-            </a>
-          </div>
-
-          <div class="col">
-            <a href="#" class="category-item text-center">
-              <div class="category-icon-wrapper">
-                <img src="./designer/images/6CordlessDrillMachine.webp">
-
-              </div>
-              <div class="leadsuresubheading">Cordless Drill</div>
-            </a>
-          </div>
-
-          <div class="col">
-            <a href="#" class="category-item text-center">
-              <div class="category-icon-wrapper">
-                <img src="./designer/images/7SawBlade.webp">
-
-              </div>
-              <div class="leadsuresubheading">Saw Blade</div>
-            </a>
-          </div>
-
-
-        </div>
-      </div>
-    </section>
-
-
-
-       <!-- highlights section code -->
+    
+    <!-- highlights section code -->
 
     <section class="highlights-section leadsure">
       <div class="container">
         <div class="row">
 
           <div class="col-lg-6 wow fadeInLeft animated" data-wow-delay=".1s">
-            <div class="faq-title">OUR <span class="colordhead">HIGHLIGHTS</span> </div>
-            <div class="separator"></div>
+            <div class="faq-title">OUR MISSION & <span class="colordhead">CORE VALUES</span> </div>
+
 
             <div class="row row-cols-2 row-cols-lg-3 g-3 mt-4">
 
               <div class="col">
                 <div class="highlight-box">
-                  <img src="https://www.svgrepo.com/show/384034/dart-mission-goal-success.svg" class=" box-icon"></img>
-                  <div class="leadsuresubheading mt-3">Mission</div>
+                  <img src="https://media.istockphoto.com/id/2153610608/vector/a-logo-with-a-book-and-stars-that-says-quality.jpg?s=612x612&w=0&k=20&c=oWxtstDDDpJFLl6NurqEEWiCd4EjfNZ3r56fKdn5u1s=" class=" box-icon"></img>
+                  <div class="leadsuresubheading mt-3">Quality</div>
                 </div>
               </div>
 
               <div class="col">
                 <div class="highlight-box">
-                  <img src="https://www.svgrepo.com/show/482815/eye-6.svg" class=" box-icon"></img>
+                  <img src="https://media.istockphoto.com/id/672909012/vector/idea-solution-bulb-human-man-head-brain-concept-illustration-art.jpg?s=612x612&w=0&k=20&c=6hVnwLq3YiQyRxFiQakGOk4QFS7xrFzMnqwCN5rJyfg=" class=" box-icon"></img>
 
-                  <div class="leadsuresubheading mt-3">Vision</div>
+                  <div class="leadsuresubheading mt-3">Innovation</div>
                 </div>
               </div>
 
               <div class="col">
                 <div class="highlight-box">
-                  <img src="https://www.svgrepo.com/show/513650/diamond.svg" class=" box-icon"></img>
+                  <img src="https://media.istockphoto.com/id/1220736570/vector/reception-receptionist-desk-blue-color-office-service-icon.jpg?s=612x612&w=0&k=20&c=-i5b15JORfXWzpLEVt_cAKCg2htpnOl0teizdSaeJvw=" class=" box-icon"></img>
 
-                  <div class="leadsuresubheading mt-3">Core Values</div>
+                  <div class="leadsuresubheading mt-3">Service</div>
                 </div>
               </div>
 
               <div class="col">
                 <div class="highlight-box">
-                  <img src="https://www.svgrepo.com/show/427534/idea-light-lightbulb.svg" class=" box-icon"></img>
+                  <img src="https://media.istockphoto.com/id/2152931053/vector/develop-business-and-improve-shop-property-investment-business-save-to-buy-a-shop-support.jpg?s=612x612&w=0&k=20&c=N0uVuM40Nf58LoGzeQ_FwtHrHMwwVQLaKpOcbuiSYv8=" class=" box-icon"></img>
 
-                  <div class="leadsuresubheading mt-3">Strategy</div>
+                  <div class="leadsuresubheading mt-3">Affordability</div>
                 </div>
               </div>
 
               <div class="col">
                 <div class="highlight-box">
-                  <img src="https://www.svgrepo.com/show/261547/research.svg" class=" box-icon"></img>
+                  <img src="https://media.istockphoto.com/id/1159192589/vector/justice-scales-line-icon-in-flat-style-vector-for-app-ui-websites-black-icon-vector.jpg?s=612x612&w=0&k=20&c=xCABEIAniHvfkz1pts0Oc_koWcJ2bAwS6mnATP7lXPA=" class=" box-icon"></img>
 
-                  <div class="leadsuresubheading mt-3">Research</div>
+                  <div class="leadsuresubheading mt-3">Integrity</div>
                 </div>
               </div>
 
               <div class="col">
                 <div class="highlight-box">
-                  <img src="https://www.svgrepo.com/show/308264/global-leader-happy-strong-power.svg" class=" box-icon"></img>
+                  <img src="https://media.istockphoto.com/id/980681946/vector/meeting-room-people-logo-group-of-four-persons-in-circle.jpg?s=612x612&w=0&k=20&c=HpQ5giWTIhsKQHOthfNNBdksQ7Uoj3nKwf4oUlP_zuk=" class=" box-icon"></img>
 
-                  <div class="leadsuresubheading mt-3">Leadership</div>
+                  <div class="leadsuresubheading mt-3">Colloboration</div>
                 </div>
               </div>
 
@@ -308,13 +212,17 @@
         <div class="mission-card-wrapper wow fadeInRight animated" data-wow-delay=".1s">
           <div class="mission-card">
             <div class="card-header">
-              <img src="https://www.svgrepo.com/show/322081/conqueror.svg" class="box-icon"></img>
-              <div class="leadsuresubheading">OUR MISSION</div>
+              <img src="https://media.istockphoto.com/id/1304020328/vector/happy-woman-holding-huge-tourists-binocular.jpg?s=612x612&w=0&k=20&c=095ojLDyYGQTDKXaCK24Yhk3I3LXdV8hPwlggSsTyGY=" class="box-icon"></img>
+              <div class="leadsuresubheading">OUR MISSION & CORE VALUE</div>
             </div>
             <p class="leadsurepara">
-              Ultra Touch Power Tool is one of the leading manufacturers and suppliers of premium hardware tools in Mumbai. We specialize in producing high-quality screwdrivers, nuts, bolts, wrenches, and other precision-engineered tools designed for both industrial and household use. Known for durability, accuracy,
-              Ultra Touch Power Tool is one of the leading manufacturers and suppliers of premium hardware tools in Mumbai. We specialize in producing high-quality nuts, bolts, wrenches, and other
-
+              At Shelves Tech Private Limited, we are driven by a commitment to excellence, innovation, and
+              customer satisfaction. We combine our technical expertise with a deep understanding of healthcare
+              needs to deliver sustainable and impactful solutions. Our dedicated team of engineers, project
+              Building Healthier Futures, Globally We believe that access to quality healthcare is a fundamental
+              right. Our vision is to be the preferred partner for governments, private institutions, and research
+              bodies seeking to enhance their healthcare capabilities. We achieve this by providing integrated,
+            </p>
           </div>
         </div>
 
@@ -322,37 +230,125 @@
     </section>
 
 
-    <!-- ***********************seo section code************************* -->
+
+    <!--******************************working process section******************** -->
+
+    <section class="working-process-section leadsure">
+      <div class="container">
+
+        <div class="row justify-content-center  wow fadeInUp animated" data-wow-delay=".1s">
+          <div class="col-lg-8 text-center">
+            <div class="section-title text-light">Why Choose Us</div>
+          </div>
+        </div>
+
+        <div class="row  wow fadeInRight animated" data-wow-delay=".1s">
+
+          <div class="col-lg-3 col-md-6 col-6">
+            <div class="process-step active text-center">
+              <span class="step-number">01</span>
+              <div class="step-icon-wrapper">
+               <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="currentColor" class="bi bi-asterisk" viewBox="0 0 16 16">
+  <path d="M8 0a1 1 0 0 1 1 1v5.268l4.562-2.634a1 1 0 1 1 1 1.732L10 8l4.562 2.634a1 1 0 1 1-1 1.732L9 9.732V15a1 1 0 1 1-2 0V9.732l-4.562 2.634a1 1 0 1 1-1-1.732L6 8 1.438 5.366a1 1 0 0 1 1-1.732L7 6.268V1a1 1 0 0 1 1-1"/>
+</svg>
+              </div>
+              <div class="step-title">Advanced Imaging Modalities
+              </div>
+
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 col-6">
+            <div class="process-step text-center">
+              <span class="step-number">02</span>
+              <div class="step-icon-wrapper">
+                <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="currentColor" class="bi bi-capsule-pill" viewBox="0 0 16 16">
+  <path d="M11.02 5.364a3 3 0 0 0-4.242-4.243L1.121 6.778a3 3 0 1 0 4.243 4.243l5.657-5.657Zm-6.413-.657 2.878-2.879a2 2 0 1 1 2.829 2.829L7.435 7.536zM12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8m-.5 1.042a3 3 0 0 0 0 5.917zm1 5.917a3 3 0 0 0 0-5.917z"/>
+</svg>
+              </div>
+              <div class="step-title">Medical
+                Gas
+                Solutions</div>
+
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 col-6">
+            <div class="process-step text-center">
+              <span class="step-number">03</span>
+              <div class="step-icon-wrapper">
+               <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="currentColor" class="bi bi-clipboard-pulse" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M10 1.5a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5zm-5 0A1.5 1.5 0 0 1 6.5 0h3A1.5 1.5 0 0 1 11 1.5v1A1.5 1.5 0 0 1 9.5 4h-3A1.5 1.5 0 0 1 5 2.5zm-2 0h1v1H3a1 1 0 0 0-1 1V14a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V3.5a1 1 0 0 0-1-1h-1v-1h1a2 2 0 0 1 2 2V14a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3.5a2 2 0 0 1 2-2m6.979 3.856a.5.5 0 0 0-.968.04L7.92 10.49l-.94-3.135a.5.5 0 0 0-.895-.133L4.232 10H3.5a.5.5 0 0 0 0 1h1a.5.5 0 0 0 .416-.223l1.41-2.115 1.195 3.982a.5.5 0 0 0 .968-.04L9.58 7.51l.94 3.135A.5.5 0 0 0 11 11h1.5a.5.5 0 0 0 0-1h-1.128z"/>
+</svg>
+              </div>
+              <div class="step-title">General
+                Hospital
+                Equipment</div>
+
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 col-6">
+            <div class="process-step text-center">
+              <span class="step-number">04</span>
+              <div class="step-icon-wrapper">
+                <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="currentColor" class="bi bi-eyedropper" viewBox="0 0 16 16">
+  <path d="M13.354.646a1.207 1.207 0 0 0-1.708 0L8.5 3.793l-.646-.647a.5.5 0 1 0-.708.708L8.293 5l-7.147 7.146A.5.5 0 0 0 1 12.5v1.793l-.854.853a.5.5 0 1 0 .708.707L1.707 15H3.5a.5.5 0 0 0 .354-.146L11 7.707l1.146 1.147a.5.5 0 0 0 .708-.708l-.647-.646 3.147-3.146a1.207 1.207 0 0 0 0-1.708zM2 12.707l7-7L10.293 7l-7 7H2z"/>
+</svg>
+              </div>
+              <div class="step-title">Hospital and
+                Lab Furniture</div>
+
+            </div>
+          </div>
+
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-10 text-center">
+            <p class="section-description">
+              Advanced Imaging Modalities
+              Specializing in CT Scan machines including new and refurbished machines, we equip hospitals with
+              high-resolution diagnostic imaging capabilities crucial for accurate diagnosis and treatment planning.
+              Medical Gas Solutions
+              We are experts in the design, installation, and commissioning of PSA Oxygen Plants, ensuring a
+              reliable and cost-effective supply of medical-grade oxygen for critical patient care.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+
+
+
+    <!-- *******************************SEO CONTENT SECTION AREA****************************** -->
     <section class="section-highlight leadsure">
       <div class="container">
-        <div class="row g-2 g-md-3 align-items-start  wow fadeInLeft animated" data-wow-delay=".1s"> <!-- Left Column (Content first now) -->
+        <div class="row g-2 g-md-3 align-items-start"> <!-- Left Column (Content first now) -->
 
-          <div class="col-lg-12 col-md-7 col-12">
-            <div class="feature-copy h-100"> <input type="checkbox" id="read-more-toggle" class="read-more-toggle"> <!-- Content wrapper -->
+          <div class="col-lg-4 col-md-5 col-12 wow fadeInLeft animated" data-wow-delay=".1s">
+            <div class="scrollcard h-100"> <img src="https://media.istockphoto.com/id/925425714/photo/female-scientist-uses-tablet-computer-in-the-modern-brain-study-laboratory-and-monitors-eeg.jpg?s=612x612&w=0&k=20&c=lmDhUyh4aiHje_2u1vW9vDLToIx2KY_vVgWl_PwOc6M=" alt="Lorem Ipsum Image" title="Lorem Ipsum Image" class="img-fluid" loading="lazy" decoding="async"> </div>
+          </div>
+          <div class="col-lg-8 col-md-7 col-12 wow fadeInRight animated" data-wow-delay=".1s">
+            <div class="feature-copy h-100"> <!-- Hidden checkbox for toggle --> <input type="checkbox" id="read-more-toggle" class="read-more-toggle"> <!-- Content wrapper -->
               <div class="seo-content61 leadseo">
-                <h2>Unleash Power and Precision with the Ultra Touch Angle Grinder</h2>
-                <p>The Ultra Touch Angle Grinder is a high-performance power tool built for professionals who value precision, durability, and efficiency. Designed in Mumbai, this tool ensures smooth operation whether you are cutting, grinding, polishing, or finishing metal and concrete surfaces. Its compact yet powerful build makes it a must-have for workshops, fabrication units, and home users alike.</p>
+                <h2>Leading Provider of High-Quality Hospital Equipment in Mumbai</h2>
+                <p><strong>Shelves</strong> is a trusted name in <strong>medical and hospital equipment manufacturing</strong> in delhi, offering a wide range of reliable, durable, and precision-built healthcare tools. We are committed to supporting hospitals, clinics, and healthcare professionals with equipment that ensures safety, comfort, and efficiency in patient care.</p>
 
-                <h2>Engineered for Performance and Long-Lasting Quality</h2>
-                <p>Each Ultra Touch Angle Grinder is crafted using advanced technology and high-quality components to deliver consistent results even in demanding work conditions. Its powerful motor offers high torque and stable speed, making it perfect for industrial and heavy-duty applications.</p>
-                <p>The ergonomic soft-grip handle provides excellent comfort and control during long hours of use, while its heat-resistant design ensures safety and durability. From construction sites to repair shops, the Ultra Touch Angle Grinder performs flawlessly across various tasks.</p>
-                <p>Whether you need to smooth weld joints, cut through steel pipes, or polish metal surfaces, this grinder combines strength with precision for unmatched results every time.</p>
+                <h2>Innovative and Reliable Medical Solutions</h2>
+                <p>At <strong>Shelves</strong>, we design and manufacture an extensive range of <strong>hospital equipment</strong> including <strong>hospital beds, surgical instruments, trolleys, stretchers, wheelchairs, and examination tables</strong>. Every product is built with advanced technology and strict quality standards to meet the growing demands of modern healthcare environments.</p>
+                <p><strong>Shelves</strong> aims to empower healthcare professionals by providing dependable medical equipment that enhances patient care and hospital efficiency. With a focus on <strong>innovation, quality, and customer satisfaction</strong>, we continue to set benchmarks in the hospital equipment industry.</p>
 
-                <h3>Why Choose Ultra Touch Angle Grinder</h3>
-                <p>The Ultra Touch Angle Grinder is trusted by technicians, builders, and metalworkers across Mumbai for its reliability, performance, and easy maintenance. It’s designed to handle heavy workloads with minimal vibration and maximum output, ensuring efficiency and comfort.</p>
 
-                <p>Each unit is quality-tested to guarantee durability, safety, and smooth performance even in tough conditions. Our commitment to engineering excellence ensures that every user experiences superior power and precision.</p>
+                <p>Our equipment is engineered for easy operation, durability, and hygiene — helping medical staff perform their duties with greater precision and confidence. From patient support systems to surgical tools, every detail reflects our dedication to excellence and innovation.</p>
 
-                <p>With a focus on technology, durability, and user comfort, the Ultra Touch Angle Grinder stands out as a dependable power tool for every professional and DIY enthusiast in Mumbai.</p>
-                <ul>
-                  <li>Powerful motor for consistent cutting and grinding</li>
-                  <li>Ergonomic and lightweight design for better handling</li>
-                  <li>Durable body structure for long-term use</li>
-                  <li>Ideal for metal fabrication, polishing, and surface finishing</li>
-                </ul>
+                <h3>Supporting Healthcare Excellence</h3>
+                <p><strong>Shelves</strong> aims to empower healthcare professionals by providing dependable medical equipment that enhances patient care and hospital efficiency. With a focus on <strong>innovation, quality, and customer satisfaction</strong>, we continue to set benchmarks in the hospital equipment industry.</p>
 
                 <h3>Conclusion</h3>
-                <p>Experience the perfect balance of power, safety, and control with the Ultra Touch Angle Grinder — your trusted power tool partner for industrial and personal projects in Mumbai.</p>
+                <p>Choose <strong>Shelves</strong> for top-quality <strong>hospital equipment in Mumbai</strong> that combines durability, innovation, and affordability. Together, let’s build a healthier and more efficient healthcare environment.</p>
 
               </div><label for="read-more-toggle" class="read-more-btn"></label>
             </div>
@@ -361,7 +357,6 @@
         </div>
       </div>
     </section>
-
   </main>
 
 

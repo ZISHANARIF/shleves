@@ -18,11 +18,11 @@
     <main>
 
         <!-- ===== Breadcrumb Hero (bc01) ===== -->
-        <div class="img-breadcum">
+       <div class="img-breadcum">
             <div class="container">
-                <img src="https://media.istockphoto.com/id/120984383/photo/man-cutting-diamond.jpg?s=612x612&w=0&k=20&c=IBeDUNy0CTMvqhsZzSp5sABrBXShJqKp6u_UFPDQbaM="  loading="lazy"  decoding="async"  title="About Us" alt="About Us" />
-                <div class="sub-tt">Ultra Touch</div>
-                <div class="tt">Ultra Touch</div>
+                <img src="https://media.istockphoto.com/id/2171125786/photo/human-heart-on-ecg-background-3d-illustration.jpg?s=612x612&w=0&k=20&c=PZapfRzXsAUfOZbJmFQZ7wRWHVVQKLkcZ_q2ARiz2q0=" loading="lazy" decoding="async" title="About Us" alt="About Us" />
+                <div class="sub-tt">Shelves Tech Private Limited</div>
+                <h1 class="tt">Shelves Tech Private Limited</h1>
             </div>
         </div>
         <div class="breadcum-sec">
@@ -42,24 +42,32 @@
                         <article class="main-content105">
                             <div class="blog-title-wrapper105">
                                
-                                <div class="leadsuresubheading"> Ultra Touch Power Tool – Trusted Hardware Tools Manufacturer in Mumbai </div>
+                                <div class="leadsuresubheading"> Hospital Equipment – Precision, Safety, and Reliability by Shelves</div>
                             </div>
 
-                            <img src="https://media.istockphoto.com/id/120984383/photo/man-cutting-diamond.jpg?s=612x612&w=0&k=20&c=IBeDUNy0CTMvqhsZzSp5sABrBXShJqKp6u_UFPDQbaM="  loading="lazy"  decoding="async"
+                            <img src="https://media.istockphoto.com/id/903037628/photo/close-up-steralized-surgical-tools-for-laparoscopic-surgery-selective-focus.jpg?s=612x612&w=0&k=20&c=qLscNauNr5kblN6tqb2LbGzayaUoP1ieEMzlmfdjbDE="  loading="lazy"  decoding="async"
                               alt="Scientist working in a high-tech industrial lab" class="blog-image105">
                             <div class="blog-meta105">
 
                                 <span>October 13, 2025</span>
                             </div>
                             <div class="blog-body105 leadseo">
-                                <h2>High-performance screwdrivers for industrial and domestic use</h2>
-                                <p>
-Ultra Touch Power Tool is one of the leading manufacturers and suppliers of premium hardware tools in Mumbai. We specialize in producing high-quality screwdrivers, nuts, bolts, wrenches, and other precision-engineered tools designed for both industrial and household use. Known for durability, accuracy, and ergonomic design, our tools are crafted to meet the needs of professionals, technicians, and DIY users across Mumbai and nearby regions.</p>
-                                <p>Complete your setup with our matching accessories in <strong>Delhi</strong>, including ,robe hooks. Every accessory is designed to complement your bath fittings and bring a sense of harmony to your bathroom décor.</p>
-                                <p>At Ultra Touch Power Tool, we focus on innovation, reliability, and precision. Every screwdriver, nut, and hardware tool is tested under strict quality standards to deliver consistent performance even in tough working envi</p>
-                                <h2>Complete your setup with our matching hardware accessories in</h2>
-                                <p>At Ultra Touch Power Tool, we focus on innovation, reliability, and precision. Every screwdriver, nut, and hardware tool is tested under strict quality standards to deliver consistent performance even in tough working envi</p>
+                                <h2>Leading Provider of High-Quality Hospital Equipment in Mumbai</h2>
+                <p><strong>Shelves</strong> is a trusted name in <strong>medical and hospital equipment manufacturing</strong> in delhi, offering a wide range of reliable, durable, and precision-built healthcare tools. We are committed to supporting hospitals, clinics, and healthcare professionals with equipment that ensures safety, comfort, and efficiency in patient care.</p>
 
+                <h2>Innovative and Reliable Medical Solutions</h2>
+                <p>At <strong>Shelves</strong>, we design and manufacture an extensive range of <strong>hospital equipment</strong> including <strong>hospital beds, surgical instruments, trolleys, stretchers, wheelchairs, and examination tables</strong>. Every product is built with advanced technology and strict quality standards to meet the growing demands of modern healthcare environments.</p>
+                <p><strong>Shelves</strong> aims to empower healthcare professionals by providing dependable medical equipment that enhances patient care and hospital efficiency. With a focus on <strong>innovation, quality, and customer satisfaction</strong>, we continue to set benchmarks in the hospital equipment industry.</p>
+
+
+                <p>Our equipment is engineered for easy operation, durability, and hygiene — helping medical staff perform their duties with greater precision and confidence. From patient support systems to surgical tools, every detail reflects our dedication to excellence and innovation.</p>
+
+                <h3>Supporting Healthcare Excellence</h3>
+                <p><strong>Shelves</strong> aims to empower healthcare professionals by providing dependable medical equipment that enhances patient care and hospital efficiency. With a focus on <strong>innovation, quality, and customer satisfaction</strong>, we continue to set benchmarks in the hospital equipment industry.</p>
+
+                <h3>Conclusion</h3>
+                <p>Choose <strong>Shelves</strong> for top-quality <strong>hospital equipment in Mumbai</strong> that combines durability, innovation, and affordability. Together, let’s build a healthier and more efficient healthcare environment.</p>
+    
                                 </div>
                         </article>
                     </div>
@@ -70,34 +78,34 @@ Ultra Touch Power Tool is one of the leading manufacturers and suppliers of prem
                                 <div class="widget-title105">Related Blogs</div>
                                 <ul class="related-blogs-list105">
                                     <li class="related-post-item105">
-                                        <img src="https://media.istockphoto.com/id/2200934551/photo/the-master-uses-a-diamond-blade-at-a-construction-site.jpg?s=612x612&w=0&k=20&c=AlS16v7SpCQGCpacSIhKY0VFjgRz05EEZ-h4e5yTDxw="  loading="lazy"  decoding="async"  alt="High-temperature chain oil being applied to machinery">
+                                        <img src="https://media.istockphoto.com/id/2171125786/photo/human-heart-on-ecg-background-3d-illustration.jpg?s=612x612&w=0&k=20&c=PZapfRzXsAUfOZbJmFQZ7wRWHVVQKLkcZ_q2ARiz2q0="  loading="lazy"  decoding="async"  alt="High-temperature chain oil being applied to machinery">
                                         <div>
-                                            <div class="post-title105"><a href="#">elitsed do eiusmod tempor incididunt utlabore
+                                            <div class="post-title105 zis1"><a href="#">elitsed do eiusmod tempor incididunt utlabore
                                                 </a></div>
                                                 <span class="post-dateX ">11 Sep, 2025</span>
-                                            <p class="leadsurepara xxxx">elitsed do eiusmod tempor incididunt utlabore
-                                                et dolore magna aliqua. Utenim</p>
+                                            <p class="zis3">elitsed do eiusmod tempor incididunt utlabore
+                                                et dolore magna aliqua. Utenim tempor incididunt utlabore</p>
                                         </div>
                                     </li>
                                     <li class="related-post-item105">
-                                        <img src="https://media.istockphoto.com/id/2200934551/photo/the-master-uses-a-diamond-blade-at-a-construction-site.jpg?s=612x612&w=0&k=20&c=AlS16v7SpCQGCpacSIhKY0VFjgRz05EEZ-h4e5yTDxw="  loading="lazy"  decoding="async"  alt="Close-up of aft products">
+                                        <img src="https://media.istockphoto.com/id/2171125786/photo/human-heart-on-ecg-background-3d-illustration.jpg?s=612x612&w=0&k=20&c=PZapfRzXsAUfOZbJmFQZ7wRWHVVQKLkcZ_q2ARiz2q0="  loading="lazy"  decoding="async"  alt="High-temperature chain oil being applied to machinery">
                                         <div>
-                                            <div class="post-title105"><a href="blog_detail.php">elitsed do eiusmod tempor incididunt utlabore</a></div>
-                                                <span class="post-dateX">11 oct, 2028</span>
-
-                                            <p class="leadsurepara ">elitsed do eiusmod tempor incididunt utlabore
-                                                et dolore magna aliqua. Utenim</p>
+                                            <div class="post-title105 zis1"><a href="#">elitsed do eiusmod tempor incididunt utlabore
+                                                </a></div>
+                                                <span class="post-dateX ">11 Sep, 2025</span>
+                                            <p class="zis3">elitsed do eiusmod tempor incididunt utlabore
+                                                et dolore magna aliqua. Utenim tempor incididunt utlabore</p>
                                         </div>
                                     </li>
 
                                     <li class="related-post-item105">
-                                        <img src="https://media.istockphoto.com/id/2200934551/photo/the-master-uses-a-diamond-blade-at-a-construction-site.jpg?s=612x612&w=0&k=20&c=AlS16v7SpCQGCpacSIhKY0VFjgRz05EEZ-h4e5yTDxw="  loading="lazy"  decoding="async"  alt="Close-up of aft products">
+                                        <img src="https://media.istockphoto.com/id/2171125786/photo/human-heart-on-ecg-background-3d-illustration.jpg?s=612x612&w=0&k=20&c=PZapfRzXsAUfOZbJmFQZ7wRWHVVQKLkcZ_q2ARiz2q0="  loading="lazy"  decoding="async"  alt="High-temperature chain oil being applied to machinery">
                                         <div>
-                                            <div class="post-title105"><a href="blog_detail.php">elitsed do eiusmod tempor incididunt</a></div>
-                                                <span class="post-dateX">11 dec, 2025</span>
-
-                                            <p class="leadsurepara ">elitsed do eiusmod tempor incididunt utlabore
-                                                et dolore magna aliqua. Utenim</p>
+                                            <div class="post-title105 zis1"><a href="#">elitsed do eiusmod tempor incididunt utlabore
+                                                </a></div>
+                                                <span class="post-dateX ">11 Sep, 2025</span>
+                                            <p class="zis3">elitsed do eiusmod tempor incididunt utlabore
+                                                et dolore magna aliqua. Utenim tempor incididunt utlabore</p>
                                         </div>
                                     </li>
                                 </ul>
@@ -110,29 +118,36 @@ Ultra Touch Power Tool is one of the leading manufacturers and suppliers of prem
                                 <div class="widget-title105">Latest Products</div>
                                 <ul class="related-blogs-list105">
                                     <li class="related-post-item105">
-                                        <img src="https://media.istockphoto.com/id/2219191850/photo/metal-plate-cutting-with-abrasive-disk-and-splashing-sparks.jpg?s=612x612&w=0&k=20&c=Pa8GbtB6IYXelOvDndC_0YFMfGStWl2zdtwlmB-xf5I="  loading="lazy"  decoding="async"  alt="High-temperature aft applied to machinery">
+                                        <img src="https://media.istockphoto.com/id/2171125786/photo/human-heart-on-ecg-background-3d-illustration.jpg?s=612x612&w=0&k=20&c=PZapfRzXsAUfOZbJmFQZ7wRWHVVQKLkcZ_q2ARiz2q0="  loading="lazy"  decoding="async"  alt="High-temperature chain oil being applied to machinery">
                                         <div>
-                                            <div class="post-title105"><a href="#"> Lorem ipsum sit amet consectetur adipiscing</a></div>
-                                            <p class="leadsurepara">elitsed do eiusmod tempor incididunt utlabore
-                                                et dolore magna aliqua. Utenim</p>
+                                            <div class="post-title105 zis1"><a href="#">elitsed do eiusmod tempor incididunt utlabore
+                                                </a></div>
+                                                <span class="post-dateX ">11 Sep, 2025</span>
+                                            <p class="zis3">elitsed do eiusmod tempor incididunt utlabore
+                                                et dolore magna aliqua. Utenim tempor incididunt utlabore</p>
                                         </div>
                                     </li>
-                                    <li class="related-post-item105">
-                                        <img src="https://media.istockphoto.com/id/2219191850/photo/metal-plate-cutting-with-abrasive-disk-and-splashing-sparks.jpg?s=612x612&w=0&k=20&c=Pa8GbtB6IYXelOvDndC_0YFMfGStWl2zdtwlmB-xf5I="  loading="lazy"  decoding="async"  alt="Close-up of aft products">
+                                   <li class="related-post-item105">
+                                        <img src="https://media.istockphoto.com/id/2171125786/photo/human-heart-on-ecg-background-3d-illustration.jpg?s=612x612&w=0&k=20&c=PZapfRzXsAUfOZbJmFQZ7wRWHVVQKLkcZ_q2ARiz2q0="  loading="lazy"  decoding="async"  alt="High-temperature chain oil being applied to machinery">
                                         <div>
-                                            <div class="post-title105"><a href="blog_detail.php">Lorem ipsum sit amet consectetur adipiscing</a></div>
-                                            <p class="leadsurepara ">elitsed do eiusmod tempor incididunt utlabore
-                                                et dolore magna aliqua. Utenim</p>
+                                            <div class="post-title105 zis1"><a href="#">elitsed do eiusmod tempor incididunt utlabore
+                                                </a></div>
+                                                <span class="post-dateX ">11 Sep, 2025</span>
+                                            <p class="zis3">elitsed do eiusmod tempor incididunt utlabore
+                                                et dolore magna aliqua. Utenim tempor incididunt utlabore</p>
                                         </div>
                                     </li>
 
-                                    <li class="related-post-item105">
-                                        <img src="https://media.istockphoto.com/id/2219191850/photo/metal-plate-cutting-with-abrasive-disk-and-splashing-sparks.jpg?s=612x612&w=0&k=20&c=Pa8GbtB6IYXelOvDndC_0YFMfGStWl2zdtwlmB-xf5I=" loading="lazy"  decoding="async"  alt="Close-up of aft  products">
+                                   <li class="related-post-item105">
+                                        <img src="https://media.istockphoto.com/id/2171125786/photo/human-heart-on-ecg-background-3d-illustration.jpg?s=612x612&w=0&k=20&c=PZapfRzXsAUfOZbJmFQZ7wRWHVVQKLkcZ_q2ARiz2q0="  loading="lazy"  decoding="async"  alt="High-temperature chain oil being applied to machinery">
                                         <div>
-                                            <div class="post-title105"><a href="blog_detail.php">Lorem ipsum sit amet consectetur adipiscing</a></div>
-                                            <p class="leadsurepara ">elitsed do eiusmod tempor incididunt utlabore
-                                                et dolore magna aliqua. Utenim</p>
+                                            <div class="post-title105 zis1"><a href="#">elitsed do eiusmod tempor incididunt utlabore
+                                                </a></div>
+                                                <span class="post-dateX ">11 Sep, 2025</span>
+                                            <p class="zis3">elitsed do eiusmod tempor incididunt utlabore
+                                                et dolore magna aliqua. Utenim tempor incididunt utlabore</p>
                                         </div>
+                                    </li>
                                     </li>
                                 </ul>
                             </div>
